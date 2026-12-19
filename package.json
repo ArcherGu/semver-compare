@@ -23,7 +23,7 @@
     "@lightwing/eslint-config": "^1.0.160",
     "@types/node": "^26.6.11",
     "@types/semver": "^7.8.0",
-    "@typescript/native": "npm:typescript@7.0.2",
+    "@typescript/native": "npm:typescript@7.1.2",
     "eslint": "^10.16.0",
     "lint-staged": "^17.6.3",
     "simple-git-hooks": "^2.14.0",
